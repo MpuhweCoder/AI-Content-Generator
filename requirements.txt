@@ -1,0 +1,5 @@
+streamlit>=1.30
+openai>=1.30
+python-dotenv>=1.0
+# Optional: only needed for the Gemini provider
+# google-generativeai>=0.7
